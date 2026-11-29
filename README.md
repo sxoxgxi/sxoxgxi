@@ -1,4 +1,4 @@
-<h4 align='center'>Although the world is full of suffering, it is also full of the overcoming of it. - <a href='https://duckduckgo.com/?q=Helen+Keller' target='_blank'>Helen Keller</a>.</h4>
+<h4 align='center'>You may be one person in this world, but to one person you may mean the world. - <a href='https://duckduckgo.com/?q=Unknown' target='_blank'>Unknown</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
