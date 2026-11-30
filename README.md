@@ -1,4 +1,4 @@
-<h4 align='center'>You may be one person in this world, but to one person you may mean the world. - <a href='https://duckduckgo.com/?q=Unknown' target='_blank'>Unknown</a>.</h4>
+<h4 align='center'>Identify your problems, but give your power and energy to solutions. - <a href='https://duckduckgo.com/?q=Tony+Robbins' target='_blank'>Tony Robbins</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
