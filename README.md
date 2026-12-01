@@ -1,4 +1,4 @@
-<h4 align='center'>Identify your problems, but give your power and energy to solutions. - <a href='https://duckduckgo.com/?q=Tony+Robbins' target='_blank'>Tony Robbins</a>.</h4>
+<h4 align='center'>Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful. - <a href='https://duckduckgo.com/?q=Colin+R.+Davis' target='_blank'>Colin R. Davis</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
