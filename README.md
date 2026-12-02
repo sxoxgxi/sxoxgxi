@@ -1,4 +1,4 @@
-<h4 align='center'>Success is not the key to happiness. Happiness is the key to success. If you love what you are doing, you will be successful. - <a href='https://duckduckgo.com/?q=Colin+R.+Davis' target='_blank'>Colin R. Davis</a>.</h4>
+<h4 align='center'>Know yourself and you will win all battles. - <a href='https://duckduckgo.com/?q=Sun+Tzu' target='_blank'>Sun Tzu</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
