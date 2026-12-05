@@ -1,4 +1,4 @@
-<h4 align='center'>Courage is what it takes to stand up and speak. Courage is also what it takes to sit down and listen. - <a href='https://duckduckgo.com/?q=Winston+Churchill' target='_blank'>Winston Churchill</a>.</h4>
+<h4 align='center'>Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future. - <a href='https://duckduckgo.com/?q=Earl+Nightingale' target='_blank'>Earl Nightingale</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
