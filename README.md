@@ -1,4 +1,4 @@
-<h4 align='center'>Learn to enjoy every minute of your life. Be happy now. Don't wait for something outside of yourself to make you happy in the future. - <a href='https://duckduckgo.com/?q=Earl+Nightingale' target='_blank'>Earl Nightingale</a>.</h4>
+<h4 align='center'>When angry count to ten before you speak. If very angry, count to one hundred. - <a href='https://duckduckgo.com/?q=Thomas+Jefferson' target='_blank'>Thomas Jefferson</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
