@@ -1,4 +1,4 @@
-<h4 align='center'>When angry count to ten before you speak. If very angry, count to one hundred. - <a href='https://duckduckgo.com/?q=Thomas+Jefferson' target='_blank'>Thomas Jefferson</a>.</h4>
+<h4 align='center'>You're only given a little spark of madness. You mustn't lose it. - <a href='https://duckduckgo.com/?q=Robin+Williams' target='_blank'>Robin Williams</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
