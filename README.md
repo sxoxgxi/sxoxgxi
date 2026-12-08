@@ -1,4 +1,4 @@
-<h4 align='center'>You're only given a little spark of madness. You mustn't lose it. - <a href='https://duckduckgo.com/?q=Robin+Williams' target='_blank'>Robin Williams</a>.</h4>
+<h4 align='center'>Time is more valuable than money. You can get more money, but you cannot get more time. - <a href='https://duckduckgo.com/?q=Jim+Rohn' target='_blank'>Jim Rohn</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
