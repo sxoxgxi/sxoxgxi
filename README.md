@@ -1,4 +1,4 @@
-<h4 align='center'>Intelligent men are cruel. Stupid men are monstrously cruel. - <a href='https://duckduckgo.com/?q=Jack+London' target='_blank'>Jack London</a>.</h4>
+<h4 align='center'>Attitude, not aptitude, determines altitude. - <a href='https://duckduckgo.com/?q=Zig+Ziglar' target='_blank'>Zig Ziglar</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
