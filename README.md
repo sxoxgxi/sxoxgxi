@@ -1,4 +1,4 @@
-<h4 align='center'>Attitude, not aptitude, determines altitude. - <a href='https://duckduckgo.com/?q=Zig+Ziglar' target='_blank'>Zig Ziglar</a>.</h4>
+<h4 align='center'>From error to error one discovers the entire truth. - <a href='https://duckduckgo.com/?q=Sigmund+Freud' target='_blank'>Sigmund Freud</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
