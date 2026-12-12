@@ -1,4 +1,4 @@
-<h4 align='center'>From error to error one discovers the entire truth. - <a href='https://duckduckgo.com/?q=Sigmund+Freud' target='_blank'>Sigmund Freud</a>.</h4>
+<h4 align='center'>The truth is heavy, therefore few care to carry it. - <a href='https://duckduckgo.com/?q=Winston+Churchill' target='_blank'>Winston Churchill</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
