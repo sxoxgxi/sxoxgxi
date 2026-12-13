@@ -1,4 +1,4 @@
-<h4 align='center'>The truth is heavy, therefore few care to carry it. - <a href='https://duckduckgo.com/?q=Winston+Churchill' target='_blank'>Winston Churchill</a>.</h4>
+<h4 align='center'>Things turn out best for the people who make the best of the way things turn out. - <a href='https://duckduckgo.com/?q=John+Wooden' target='_blank'>John Wooden</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
