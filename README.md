@@ -1,4 +1,4 @@
-<h4 align='center'>Things turn out best for the people who make the best of the way things turn out. - <a href='https://duckduckgo.com/?q=John+Wooden' target='_blank'>John Wooden</a>.</h4>
+<h4 align='center'>There can be no greater gift than that of giving one's time and energy to help others without expecting anything in return. - <a href='https://duckduckgo.com/?q=Nelson+Mandela' target='_blank'>Nelson Mandela</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
