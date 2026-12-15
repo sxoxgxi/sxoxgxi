@@ -1,4 +1,4 @@
-<h4 align='center'>There can be no greater gift than that of giving one's time and energy to help others without expecting anything in return. - <a href='https://duckduckgo.com/?q=Nelson+Mandela' target='_blank'>Nelson Mandela</a>.</h4>
+<h4 align='center'>To arrive at the simplest truth requires years of contemplation. - <a href='https://duckduckgo.com/?q=Isaac+Newton' target='_blank'>Isaac Newton</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
