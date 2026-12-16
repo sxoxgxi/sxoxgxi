@@ -1,4 +1,4 @@
-<h4 align='center'>To arrive at the simplest truth requires years of contemplation. - <a href='https://duckduckgo.com/?q=Isaac+Newton' target='_blank'>Isaac Newton</a>.</h4>
+<h4 align='center'>He who hesitates is a damned fool. - <a href='https://duckduckgo.com/?q=Mae+West' target='_blank'>Mae West</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
