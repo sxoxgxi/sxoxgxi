@@ -1,4 +1,4 @@
-<h4 align='center'>Your time is limited, don't waste it living someone else's life. - <a href='https://duckduckgo.com/?q=Colin+R.+Davis' target='_blank'>Colin R. Davis</a>.</h4>
+<h4 align='center'>There is only one thing in the world worse than being talked about, and that is not being talked about. - <a href='https://duckduckgo.com/?q=Oscar+Wilde' target='_blank'>Oscar Wilde</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
