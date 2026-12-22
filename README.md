@@ -1,4 +1,4 @@
-<h4 align='center'>Any fool can paint a picture, but it takes a wise man to be able to sell it. - <a href='https://duckduckgo.com/?q=Samuel+Butler' target='_blank'>Samuel Butler</a>.</h4>
+<h4 align='center'>To be happy we need something to solve. Happiness is therefore a form of action. - <a href='https://duckduckgo.com/?q=Mark+Manson' target='_blank'>Mark Manson</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
