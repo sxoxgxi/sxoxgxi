@@ -1,4 +1,4 @@
-<h4 align='center'>It is dangerous to be right in matters on which the established authorities are wrong. - <a href='https://duckduckgo.com/?q=Voltaire' target='_blank'>Voltaire</a>.</h4>
+<h4 align='center'>Turn off your mind, relax, and float downstream. - <a href='https://duckduckgo.com/?q=John+Lennon' target='_blank'>John Lennon</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
