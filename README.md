@@ -1,4 +1,4 @@
-<h4 align='center'>There are dark shadows on the earth, but its lights are stronger in the contrast. - <a href='https://duckduckgo.com/?q=Charles+Dickens' target='_blank'>Charles Dickens</a>.</h4>
+<h4 align='center'>Do you want to know who you are? Don't ask. Act! Action will delineate and define you. - <a href='https://duckduckgo.com/?q=Thomas+Jefferson' target='_blank'>Thomas Jefferson</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
