@@ -1,4 +1,4 @@
-<h4 align='center'>Do you want to know who you are? Don't ask. Act! Action will delineate and define you. - <a href='https://duckduckgo.com/?q=Thomas+Jefferson' target='_blank'>Thomas Jefferson</a>.</h4>
+<h4 align='center'>I no doubt deserved my enemies, but I don't believe I deserved my friends. - <a href='https://duckduckgo.com/?q=Walt+Whitman' target='_blank'>Walt Whitman</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
