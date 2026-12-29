@@ -1,4 +1,4 @@
-<h4 align='center'>I no doubt deserved my enemies, but I don't believe I deserved my friends. - <a href='https://duckduckgo.com/?q=Walt+Whitman' target='_blank'>Walt Whitman</a>.</h4>
+<h4 align='center'>Faith is taking the first step even when you don't see the whole staircase. - <a href='https://duckduckgo.com/?q=Martin+Luther+King,+Jr.' target='_blank'>Martin Luther King, Jr.</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
