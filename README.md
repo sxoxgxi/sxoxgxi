@@ -1,4 +1,4 @@
-<h4 align='center'>Faith is taking the first step even when you don't see the whole staircase. - <a href='https://duckduckgo.com/?q=Martin+Luther+King,+Jr.' target='_blank'>Martin Luther King, Jr.</a>.</h4>
+<h4 align='center'>If you are going to achieve excellence in big things, you develop the habit in little matters. - <a href='https://duckduckgo.com/?q=Colin+Powell' target='_blank'>Colin Powell</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
