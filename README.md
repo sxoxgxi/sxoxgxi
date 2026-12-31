@@ -1,4 +1,4 @@
-<h4 align='center'>If you are going to achieve excellence in big things, you develop the habit in little matters. - <a href='https://duckduckgo.com/?q=Colin+Powell' target='_blank'>Colin Powell</a>.</h4>
+<h4 align='center'>The two most important days in your life are the day you are born and the day you find out why. - <a href='https://duckduckgo.com/?q=Mark+Twain' target='_blank'>Mark Twain</a>.</h4>
 
 <p align='center' socials>
   <a href='https://discord.gg/96EA7ENfV9'>
